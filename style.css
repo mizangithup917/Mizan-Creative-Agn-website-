@@ -1,0 +1,115 @@
+
+*{
+  margin: 0;
+  padding: 0;
+}
+/* common style */
+.button_style{
+  background-color: #5956E8;
+  font-size: 20px;
+  padding: 15px 25px;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-weight: 700;
+}
+
+.button_style:hover{
+  background-color: blueviolet;
+  transition: 0.5s;
+}
+
+.bg_color{
+  background-color: #5956E8;
+}
+
+.Flex_item{
+  display: flex;
+  justify-content: space-between;
+  margin: 0 auto;
+  align-items: center;
+}
+
+/* font */
+
+.inter_font{
+  font-family: "Inter", sans-serif;
+  font-style: normal;
+}
+
+.nav_manu{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin: auto;
+  /* background-color: aqua; */
+  padding: 15px 0;
+ 
+
+}
+
+.logo_imags{
+  display: flex;
+  font-size: 25px;
+  margin-left: 50px;
+
+}
+.logo{
+  width: 50px;
+  height: 40px;
+}
+
+.manu_ber >ul{
+  list-style: none;
+  gap: 25px;
+  display: flex;
+}
+
+.manu_ber >ul >li >a{
+  text-decoration: none;
+  color: rgb(71, 71, 71);
+  font-weight: 600;
+}
+
+.manu_ber >ul >li:hover a{
+  color: blue;
+  cursor: pointer;
+}
+
+.contact_button{
+  margin-right: 50px;
+}
+
+/* hero area */
+.hero_area{
+  padding-top: 50px;
+}
+.hero_text{
+  margin-left: 50px;
+  width: 40%;
+}
+
+.hero_text >h2{
+  font-size: 60px;
+  color: whitesmoke;
+  padding-bottom: 20px;  
+}
+
+.hero_text >p{
+  color: white;
+  line-height: 30px;
+  padding-bottom: 20px;
+}
+.get_btn{
+  background-color: rgb(245, 245, 245);
+  color: #5956E8;
+}
+.get_btn:hover{
+  background-color: aqua;
+  transition: 0.5s;
+}
+
+.banner_img{
+  margin-right: 70px;
+}
