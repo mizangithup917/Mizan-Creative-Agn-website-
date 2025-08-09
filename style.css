@@ -3,6 +3,7 @@
   margin: 0;
   padding: 0;
 }
+
 /* common style */
 .button_style{
   background-color: #5956E8;
@@ -28,6 +29,50 @@
   justify-content: space-between;
   margin: 0 auto;
   align-items: center;
+}
+
+.head_title{
+  color: #141414;
+  font-size: 40px;
+  font-weight: 700;
+  text-align: center;
+  margin-top: 50px;
+}
+
+
+
+.p_text{
+  color: #727272;
+  line-height: 25px;
+  margin-top: 20px;
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+.card_on{
+  padding: 30px;
+ border: 1px solid #e0e0e0;
+ border-radius: 10px;
+ background-color:#fcfcfc ;
+ box-shadow: 0px 5px 10px 0px rgba(71, 71, 71, 0.075);
+}
+
+.card_icon{
+  width: 60px;
+  height: 60px;
+  border: 1px solid rgb(135, 173, 255) ;
+  border-radius: 10px;
+}
+.card_title{
+  color: #3d3d3d;
+  font-size: 25px;
+  font-weight: 600;
+  margin: 10px 0;
+ 
+}
+
+.card_p_text{
+  color: #747373;
 }
 
 /* font */
@@ -62,7 +107,7 @@
 
 .manu_ber >ul{
   list-style: none;
-  gap: 25px;
+  gap:50px;
   display: flex;
 }
 
@@ -112,4 +157,14 @@
 
 .banner_img{
   margin-right: 70px;
+}
+
+/* Our Services */
+.card_item{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  width: 1180px;
+  margin: 0 auto;
+  margin-bottom: 50px;
 }
